@@ -31,7 +31,7 @@ export default function Home() {
               initial={{ opacity: 0, y: -8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }}
               className="eyebrow" style={{ background: 'rgba(20,184,170,0.18)', color: 'var(--teal-500)' }}
             >
-              Available 24/7 · Pune, PCMC & PMC
+              Available 24/7 · PMC & PCMC
             </motion.span>
             <h1 style={{ color: 'white', fontSize: 'clamp(28px, 5.5vw, 46px)', marginBottom: 16 }}>
               Diagnostic Tests, <span style={{ color: 'var(--teal-500)' }}>Delivered To Your Door.</span>
@@ -100,7 +100,7 @@ export default function Home() {
             ['🏠', 'At-Home Service'],
             ['🕐', '24/7 Availability'],
             ['💬', 'Reports via WhatsApp'],
-            ['📍', 'Pune, PCMC & PMC'],
+            ['📍', 'PMC & PCMC'],
           ].map(([icon, text], i) => (
             <motion.div
               key={text}

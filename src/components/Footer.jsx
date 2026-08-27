@@ -15,7 +15,7 @@ export default function Footer() {
               <div style={{ fontSize: 10, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--teal-500)', fontWeight: 700 }}>X-Ray Diagnostic</div>
             </div>
           </div>
-          <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: 14 }}>Portable Diagnostics, Delivered With Care. Available 24/7 across Pune, PCMC & PMC.</p>
+          <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: 14 }}>Portable Diagnostics, Delivered With Care. Available 24/7 across Pune, PMC & PCMC .</p>
         </div>
 
         <div>

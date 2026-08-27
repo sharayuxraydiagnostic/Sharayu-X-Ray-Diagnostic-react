@@ -2,16 +2,19 @@
 // Update here if contact info changes.
 
 export const PHONE_PRIMARY = '918830739938';       // used for tel: / wa.me links (with country code)
-export const PHONE_DISPLAY_PRIMARY = '88307 39938'; // shown to users
+export const PHONE_DISPLAY_PRIMARY = '88307 39938';// shown to users
+
+
 
 export const WHATSAPP_LINK = `https://wa.me/${PHONE_PRIMARY}`;
 
-export const CONTACT_EMAIL = 'info@sharayuxraydiagnostic.com'; // dummy — replace with real email later
+export const CONTACT_EMAIL = 'sharayuxraydiagnostic@gmail.com'; 
 
 export const BUSINESS_NAME = 'Sharayu X-Ray Diagnostic, Pune';
 export const TAGLINE = 'Portable Diagnostics, Delivered With Care';
 
-export const SERVICE_AREAS = ['PCMC (Pimpri-Chinchwad)', 'PMC (Pune City)'];
+export const SERVICE_AREAS = ['PMC (Pune City)', 'PCMC (Pimpri-Chinchwad)'];
+
 
 export const SERVICES = [
   {
